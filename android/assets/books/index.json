@@ -1,0 +1,18 @@
+{
+  "books": [
+    {
+      "id": "duas100",
+      "asset": "books/duas100.json",
+      "short": "١٠٠ دعاء",
+      "noun": "دعاء",
+      "noun_few": "أدعية"
+    },
+    {
+      "id": "asmaa",
+      "asset": "books/asmaa.json",
+      "short": "أسماء الله",
+      "noun": "اسم",
+      "noun_few": "أسماء"
+    }
+  ]
+}
