@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the launch colour changes with the system's night setting; every
+         other colour is chosen in code, so no screen can end up half dark. -->
+    <color name="splash">#FF12100D</color>
+</resources>
