@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The window background behind the launcher: one flat colour, no bitmap.
+
+  An earlier build put <bitmap android:src="@mipmap/ic_launcher"/> here. From
+  API 26 that mipmap is an <adaptive-icon>, which BitmapDrawable cannot inflate,
+  so the drawable failed inside the theme before any app code ran and the app
+  closed with Resources$NotFoundException on a modern phone while opening fine
+  on API 25. No image here, no inflation, no crash.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash" />
+</layer-list>
