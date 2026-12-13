@@ -52,7 +52,7 @@ python3 -m http.server 8080  # من داخل مجلد web
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/1aafKUQy6G8Hp6CFGvgO7QeJ-HOJi8LRS
+Packaged builds and binaries are available from the project owner.
 
 - `duas-app-web-source.zip` نسخة الويب بالمصادر
 - `duas-app-android-source.zip` نسخة الأندرويد بالمصادر
@@ -107,7 +107,7 @@ Not tested:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/1aafKUQy6G8Hp6CFGvgO7QeJ-HOJi8LRS
+Packaged builds and binaries are available from the project owner.
 
 - `duas-app-web-source.zip`: the web build with sources
 - `duas-app-android-source.zip`: the Android build with sources
